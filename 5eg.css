@@ -1,0 +1,102 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 5e*/
+
+.macbook {
+  width: 400px;
+  text-align: center;
+}
+
+.macbook>span {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.info {
+  color: green;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.header {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.price {
+  font-size: 14px;
+}
+
+.button {
+  background-color: rgb(152, 152, 244);
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 15px;
+}
+
+/* 5f. */
+.stock p {
+  margin: 8px 8px;
+}
+
+.stock-price {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.price-curr {
+  font-size: 12px;
+  font-weight: 400;
+  color: gray;
+}
+
+.stock-change {
+  font-size: 12px;
+  color: green;
+}
+
+.hours {
+  font-size: 12px;
+  color: gray;
+}
+
+.hours-diff {
+  color: red;
+}
+
+/* 5g */
+.twitter {
+  width: 400px;
+}
+
+.twitter p {
+  font-size: 12px;
+}
+
+.author {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.author-tag {
+  font-weight: 400;
+  color: gray;
+}
+
+.body {
+  margin: 5px 0px;
+}
+
+.link {
+  color: rgb(123, 123, 238);
+  cursor: pointer;
+}

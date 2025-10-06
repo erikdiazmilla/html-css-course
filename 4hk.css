@@ -1,0 +1,44 @@
+div {
+  margin-bottom: 50px;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.1s ease;
+  padding: 10px 25px;
+  background-color: green;
+  color: white;
+  border: none;
+}
+
+.pagination>* {
+  margin-right: 8px;
+}
+
+.pagination>button {
+  padding: 8px;
+}
+
+.stretch-button:hover {
+  padding: 25px 50px;
+}
+
+.click-button:hover {
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.click-button:active {
+  margin-left: 5px;
+  margin-top: 5px;
+  box-shadow: none;
+}
+
+.marg-button {
+  margin: 0 10px 0 10px;
+}
+
+.marg-button:hover {
+  padding: 10px 35px;
+  margin-left: 0;
+  margin-right: 0;
+}
